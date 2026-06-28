@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_EmployeeMasterTable_S'
+define service ZUI_EMPLOYEEMASTERTABLE {
+  expose ZI_EMPLOYEEMASTERTABLE_S as EmployeeMasterTaAll;
+  expose ZI_EMPLOYEEMASTERTABLE as EmployeeMasterTable;
+}
